@@ -1,0 +1,40 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+main
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE/editors
+*.out
+coverage.html
+
+# Dependency directories (uncomment if you vendor dependencies)
+# vendor/
+
+# Go workspace file (if using local multi-module workarounds)
+go.work
+go.work.sum
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
